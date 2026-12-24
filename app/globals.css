@@ -248,11 +248,37 @@
     padding: 0.35rem 0.65rem;
 }
 
-.projectCard h2 {
+.projectCard h2,
+.projectCard h3 {
     margin: 0;
     font-size: clamp(1.4rem, 2vw, 2rem);
     font-weight: 700;
     color: #1b2b36;
+}
+
+.projectsSubsection {
+    margin-top: 2.5rem;
+}
+
+.projectsSubsectionHeader {
+    margin-bottom: 1.5rem;
+}
+
+.projectsSubsectionHeader h2 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    font-weight: 700;
+    color: #1b2b36;
+}
+
+.projectsSubsectionIntro {
+    margin: 0;
+    max-width: 760px;
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: 700;
+    color: #1d2c39;
 }
 
 .projectCard p {
@@ -287,6 +313,12 @@
 
 .projectLink:hover {
     text-decoration: underline;
+}
+
+.projectLink:focus-visible {
+    outline: 2px solid #1d2c39;
+    outline-offset: 3px;
+    border-radius: 4px;
 }
 
 .homePage {
