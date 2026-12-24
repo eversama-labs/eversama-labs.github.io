@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Prebuilt GitHub Pages previews; do not lint minified vendor bundles.
+    "public/speechspark/**",
+    "public/waitroom/**",
   ]),
 ]);
 
